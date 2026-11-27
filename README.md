@@ -8,8 +8,7 @@ Aplicação web desenvolvida para a **1ª Experiência de Aprendizagem (1ª EA)*
 
 ---
 
-## Atendimento aos Requisitos da Atividade (Passos 1 a 4)
-
+## Atendimento aos Requisitos da Atividade 
 | Etapa | Requisito Solicitado | Implementação no Projeto |
 | :--- | :--- | :--- |
 | **Passo 1** | Modelo `Aluno` com `nome`, `sobrenome` e `e-mail` | Definido em `academico/models.py` com validação de e-mail único (`EmailField(unique=True)`). |
